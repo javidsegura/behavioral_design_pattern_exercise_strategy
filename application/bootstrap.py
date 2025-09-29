@@ -26,3 +26,4 @@ def choose_strategy(kind: str, **kwargs) -> PricingStrategy:
     if kind == "ai":
         return AIDiscount(max_percent=float(kwargs.get("max_percent", 20.0)))
     raise ValueError(f"Unknown strategy kind: {kind}")
+

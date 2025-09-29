@@ -33,9 +33,6 @@ def main() -> None:
                             max_percent=args.max_percent)
     total = strat.apply(subtotal, items)
 
-    print(f"Subtotal: {subtotal:.2f}")
-    print(f"Strategy: {args.strategy}")
-    print(f"Total: {total:.2f}")
 
 
 if __name__ == "__main__":
